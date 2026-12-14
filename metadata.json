@@ -1,0 +1,6 @@
+{
+  "name": "Đại Hội Thỉnh Kinh",
+  "description": "Game show tương tác Hai cửa ải — Một chân kinh: Trắc nghiệm tốc độ, Ngôi Sao Hy Vọng và dự đoán Quân sư Thiên Đình.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

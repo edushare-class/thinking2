@@ -1,0 +1,192 @@
+@import "tailwindcss";
+
+:root {
+  --font-display: "Segoe UI", Tahoma, Arial, system-ui, -apple-system, sans-serif;
+  --font-body: "Segoe UI", Arial, Tahoma, system-ui, -apple-system, sans-serif;
+  --color-midnight: #0b1026;
+  --color-plum: #161430;
+  --color-crimson: #991b1b;
+  --color-crimson-deep: #5c0f14;
+  --color-gold: #f59e0b;
+  --color-gold-bright: #fde68a;
+  --color-gold-antique: #b45309;
+  --color-ivory: #fffdf5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-body);
+  background-color: var(--color-midnight);
+  color: var(--color-ivory);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes cloudDrift {
+  0% {
+    transform: translateX(-4%);
+  }
+  50% {
+    transform: translateX(4%);
+  }
+  100% {
+    transform: translateX(-4%);
+  }
+}
+
+@keyframes starPulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.92;
+  }
+  50% {
+    transform: scale(1.09);
+    opacity: 1;
+  }
+}
+
+@keyframes zoomEnter {
+  0% {
+    transform: scale(1.18);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes zoomBurstOut {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+
+@keyframes confettiFall {
+  0% {
+    transform: translateY(-10vh) rotate(0deg);
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(105vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+@keyframes shimmerSweep {
+  0% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(120%);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 4.5s ease-in-out infinite;
+}
+
+.animate-cloud-drift {
+  animation: cloudDrift 18s ease-in-out infinite;
+}
+
+.animate-star-pulse {
+  animation: starPulse 1.8s ease-in-out infinite;
+}
+
+.animate-zoom-enter {
+  animation: zoomEnter 0.65s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-zoom-burst {
+  animation: zoomBurstOut 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-confetti {
+  animation: confettiFall linear infinite;
+}
+
+.text-shadow-hero {
+  text-shadow:
+    0 3px 0 #5c0f14,
+    0 6px 24px rgba(0, 0, 0, 0.78);
+}
+
+.text-shadow-gold {
+  text-shadow:
+    0 2px 0 rgba(69, 10, 10, 0.85),
+    0 4px 18px rgba(0, 0, 0, 0.65);
+}
+
+.gold-frame {
+  border: 2px solid rgba(251, 191, 36, 0.72);
+  box-shadow:
+    0 0 0 1px rgba(120, 53, 15, 0.55) inset,
+    0 18px 42px rgba(4, 6, 20, 0.62);
+}
+
+.silver-frame {
+  border: 2px solid rgba(196, 181, 253, 0.62);
+  box-shadow:
+    0 0 0 1px rgba(91, 33, 182, 0.45) inset,
+    0 18px 42px rgba(6, 5, 24, 0.68);
+}
+
+.scroll-thin::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.scroll-thin::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.3);
+}
+
+.scroll-thin::-webkit-scrollbar-thumb {
+  background: rgba(245, 158, 11, 0.45);
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-cloud-drift,
+  .animate-star-pulse,
+  .animate-zoom-enter,
+  .animate-zoom-burst,
+  .animate-confetti {
+    animation: none !important;
+  }
+}
